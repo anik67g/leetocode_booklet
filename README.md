@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/anik67g/leetocode_booklet/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/anik67g/leetocode_booklet/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/anik67g/leetocode_booklet/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/anik67g/leetocode_booklet/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/anik67g/leetocode_booklet/tree/master/0560-subarray-sum-equals-k) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/anik67g/leetocode_booklet/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0697-degree-of-an-array](https://github.com/anik67g/leetocode_booklet/tree/master/0697-degree-of-an-array) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/anik67g/leetocode_booklet/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/anik67g/leetocode_booklet/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/anik67g/leetocode_booklet/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/anik67g/leetocode_booklet/tree/master/0542-01-matrix) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/anik67g/leetocode_booklet/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/anik67g/leetocode_booklet/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0877-stone-game](https://github.com/anik67g/leetocode_booklet/tree/master/0877-stone-game) |
@@ -377,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/anik67g/leetocode_booklet/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/anik67g/leetocode_booklet/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/anik67g/leetocode_booklet/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/anik67g/leetocode_booklet/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/anik67g/leetocode_booklet/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/anik67g/leetocode_booklet/tree/master/0994-rotting-oranges) |
 | [1901-find-a-peak-element-ii](https://github.com/anik67g/leetocode_booklet/tree/master/1901-find-a-peak-element-ii) |
@@ -609,6 +612,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/anik67g/leetocode_booklet/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/anik67g/leetocode_booklet/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/anik67g/leetocode_booklet/tree/master/0322-coin-change) |
+| [0542-01-matrix](https://github.com/anik67g/leetocode_booklet/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/anik67g/leetocode_booklet/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/anik67g/leetocode_booklet/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/anik67g/leetocode_booklet/tree/master/0733-flood-fill) |
