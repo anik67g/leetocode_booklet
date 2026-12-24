@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/anik67g/leetocode_booklet/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/anik67g/leetocode_booklet/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/anik67g/leetocode_booklet/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/anik67g/leetocode_booklet/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/anik67g/leetocode_booklet/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/anik67g/leetocode_booklet/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/anik67g/leetocode_booklet/tree/master/0509-fibonacci-number) |
@@ -715,4 +716,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0182-duplicate-emails](https://github.com/anik67g/leetocode_booklet/tree/master/0182-duplicate-emails) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/anik67g/leetocode_booklet/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
