@@ -268,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anik67g/leetocode_booklet/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0222-count-complete-tree-nodes](https://github.com/anik67g/leetocode_booklet/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/anik67g/leetocode_booklet/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/anik67g/leetocode_booklet/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/anik67g/leetocode_booklet/tree/master/0300-longest-increasing-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/anik67g/leetocode_booklet/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/anik67g/leetocode_booklet/tree/master/0493-reverse-pairs) |
@@ -725,4 +726,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/anik67g/leetocode_booklet/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anik67g/leetocode_booklet/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
